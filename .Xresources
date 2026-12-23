@@ -33,8 +33,11 @@ XTerm*utf8Title: true
 
 XTerm*toolBar: false
 
-XTerm*faceName: JetBrainsMono Nerd Font Mono
-XTerm*faceSize: 10
+!XTerm*faceName: JetBrainsMono Nerd Font Mono
+!XTerm*faceSize: 10
+XTerm*faceName: IosevkaTerm Nerd Font Mono
+XTerm*faceSize: 12
+
 
 XTerm*utf8: 2
 XTerm*utf8Fonts: always
